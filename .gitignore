@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environments
+.env
+SSL-SR_env/
+*.SSL-SR_env/
+
+# Logs
+logs/
+*.log
+
+# Checkpoints / data
+data/
+expriment/
+weights/
